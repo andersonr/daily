@@ -1,69 +1,105 @@
-# Daily - Aplicativo Pomodoro
+# Pomodoro Timer
 
-Um aplicativo de produtividade baseado na técnica Pomodoro, desenvolvido com Tauri, React e TypeScript.
+Um aplicativo de timer Pomodoro moderno e elegante construído com Tauri, React e TypeScript.
 
-## 🚀 Funcionalidades
+## ✨ Funcionalidades
 
-- ⏱️ **Timer Pomodoro**: Cronômetro configurável para sessões de trabalho
-- ⏸️ **Pausas**: Pausas curtas e longas automáticas
-- 📝 **Gerenciamento de Tarefas**: Adicione, edite e gerencie suas tarefas
-- 📊 **Estatísticas**: Acompanhe pomodoros completados e tempo total trabalhado
-- 🎯 **Foco**: Interface limpa e minimalista para máxima concentração
-- 🔧 **Configurável**: Ajuste tempos de trabalho e pausa conforme sua necessidade
+- ⏱️ Timer Pomodoro clássico (25 minutos de trabalho, 5 minutos de pausa)
+- ⏸️ Controles de Iniciar/Pausar e Pular
+- 🔔 Notificações sonoras ao final de cada sessão
+- 🎨 Interface moderna e minimalista
+- 🪟 Janela sempre no topo para fácil visualização
+- 🚀 Performance nativa com Tauri
 
-## 📋 Pré-requisitos
+## 🛠️ Pré-requisitos
 
-Antes de executar o projeto, certifique-se de ter instalado:
+- [Bun](https://bun.sh/) (v1.0 ou superior)
+- [Rust](https://rustup.rs/) (para compilação do Tauri)
+- [Node.js](https://nodejs.org/) (v18 ou superior, para compatibilidade)
 
-- [Node.js](https://nodejs.org/) (versão 16 ou superior)
-- [Rust](https://rustup.rs/) (para compilar o backend Tauri)
-- [Git](https://git-scm.com/)
+## 📦 Instalação
 
-## 🛠️ Instalação
-
-1. **Clone o repositório:**
+1. Clone o repositório:
    ```bash
    git clone https://github.com/andersonr/daily.git
    cd daily
    ```
 
-2. **Instale as dependências:**
+2. Instale as dependências:
    ```bash
-   npm install
+   bun install
    ```
 
-## 🚀 Executando a Aplicação
+## 🚀 Executando o Projeto
 
 ### Modo de Desenvolvimento
 ```bash
-npm run tauri dev
+bun run tauri dev
 ```
 
 ### Build para Produção
 ```bash
-npm run tauri build
+bun run tauri build
 ```
 
-## 🎮 Como Usar
+### Apenas Frontend (desenvolvimento web)
+```bash
+bun run dev
+```
 
-1. **Adicionar Tarefa**: Clique em "Adicionar Tarefa" e digite o nome da tarefa
-2. **Iniciar Pomodoro**: Clique no botão ▶️ para iniciar o cronômetro
-3. **Pausar/Retomar**: Use o botão ⏸️ para pausar ou retomar o timer
-4. **Pular**: Use o botão ⏭️ para pular para a próxima sessão
-5. **Gerenciar Tarefas**: Use os botões na lista para pausar, arquivar ou deletar tarefas
+## 🎯 Como Usar
+
+1. **Iniciar Timer**: Clique no botão ▶️ para iniciar uma sessão de 25 minutos
+2. **Pausar**: Clique no botão ⏸️ para pausar o timer
+3. **Pular**: Clique no botão ⏭️ para pular para a próxima sessão
+4. **Notificações**: O app emitirá um som quando a sessão terminar
 
 ## ⚙️ Configurações
 
-- **Tempo de Trabalho**: Duração das sessões de foco (padrão: 25 minutos)
-- **Pausa Curta**: Duração das pausas curtas (padrão: 5 minutos)
-- **Pausa Longa**: Duração das pausas longas (padrão: 15 minutos)
-- **Intervalo de Pausa Longa**: A cada quantos pomodoros fazer pausa longa (padrão: 4)
+O timer está configurado com os intervalos padrão da técnica Pomodoro:
+- **Trabalho**: 25 minutos
+- **Pausa Curta**: 5 minutos
+- **Pausa Longa**: 15 minutos (a cada 4 sessões)
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **Frontend**: React + TypeScript + Vite
-- **Backend**: Tauri (Rust)
-- **Styling**: CSS3 com design moderno e responsivo
-- **Build**: Tauri CLI
+- **Frontend**: React 19 + TypeScript + Vite
+- **Backend**: Rust + Tauri
+- **Gerenciador de Pacotes**: Bun
+- **Estilização**: CSS3 com variáveis customizadas
 
 ## 📁 Estrutura do Projeto
+
+```
+daily/
+├── src/                    # Código React/TypeScript
+│   ├── App.tsx            # Componente principal
+│   ├── App.css            # Estilos principais
+│   └── main.tsx           # Ponto de entrada
+├── src-tauri/             # Código Rust/Tauri
+│   ├── src/               # Código fonte Rust
+│   ├── Cargo.toml         # Dependências Rust
+│   └── tauri.conf.json    # Configuração do Tauri
+├── package.json           # Dependências e scripts
+└── README.md              # Este arquivo
+```
+
+## 🤝 Contribuindo
+
+1. Faça um fork do projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abra um Pull Request
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
+
+## 📚 Sobre a Técnica Pomodoro
+
+A Técnica Pomodoro é um método de gerenciamento de tempo desenvolvido por Francesco Cirillo no final dos anos 1980. A técnica usa um cronômetro para dividir o trabalho em intervalos, tradicionalmente de 25 minutos, separados por pausas curtas.
+
+---
+
+Desenvolvido com ❤️ usando Tauri + React + Bun

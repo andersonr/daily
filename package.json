@@ -4,10 +4,10 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "preview": "vite preview",
-    "tauri": "tauri"
+    "dev": "bun vite",
+    "build": "bun tsc && bun vite build",
+    "preview": "bun vite preview",
+    "tauri": "npx tauri"
   },
   "dependencies": {
     "react": "^19.1.0",
